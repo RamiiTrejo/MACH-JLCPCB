@@ -7897,6 +7897,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 151.13) (xy 161.29 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a4c489f-560c-40a3-9c7f-3bc41ee42aca")
+	)
+	(wire
+		(pts
 			(xy 106.68 149.86) (xy 107.95 149.86)
 		)
 		(stroke
@@ -8044,6 +8054,16 @@
 			(type default)
 		)
 		(uuid "27ee9599-5a10-4a54-9cba-c9f9dcecd66d")
+	)
+	(wire
+		(pts
+			(xy 166.37 146.05) (xy 170.18 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28296059-2d39-42f9-a844-00b8c064ef4c")
 	)
 	(wire
 		(pts
@@ -8894,6 +8914,16 @@
 			(type default)
 		)
 		(uuid "6e4b7a6b-0d88-4329-bc7c-bc05671de8af")
+	)
+	(wire
+		(pts
+			(xy 166.37 151.13) (xy 166.37 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e533d8b-cf55-46f1-846d-a014fed76ef5")
 	)
 	(wire
 		(pts
@@ -10727,16 +10757,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 151.13) (xy 161.29 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f74a4d94-ee00-427a-b258-8a2626c8601f")
-	)
-	(wire
-		(pts
 			(xy 31.75 123.19) (xy 34.29 123.19)
 		)
 		(stroke
@@ -11025,7 +11045,7 @@
 		)
 		(uuid "339915bf-4968-490b-868f-ea7f643bfd15")
 	)
-	(label "TUR"
+	(label "IN4"
 		(at 181.61 72.39 180)
 		(effects
 			(font
@@ -11235,7 +11255,7 @@
 		)
 		(uuid "6213c17d-e913-4fbc-ab90-a486c5eb7ece")
 	)
-	(label "IN3"
+	(label "TUR"
 		(at 181.61 80.01 180)
 		(effects
 			(font
@@ -11376,7 +11396,7 @@
 		(uuid "8291e342-b588-487b-9dfb-ebe94ead8af5")
 	)
 	(label "RESET"
-		(at 166.37 151.13 180)
+		(at 170.18 146.05 180)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -11735,7 +11755,7 @@
 		)
 		(uuid "fec3b8ec-9592-45ca-b00f-a287b4106c6d")
 	)
-	(label "IN4"
+	(label "IN3"
 		(at 181.61 77.47 180)
 		(effects
 			(font
@@ -12318,7 +12338,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 110.49 217.17 180)
+		(at 110.49 214.63 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12328,7 +12349,7 @@
 		(dnp no)
 		(uuid "098f05cd-9b03-41d1-9672-9ea389737319")
 		(property "Reference" "M4"
-			(at 107.442 219.964 0)
+			(at 107.442 211.836 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12339,7 +12360,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 111.76 217.1699 0)
+			(at 111.76 214.6301 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12351,7 +12372,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Hirose:Hirose_DF13-02P-1.25DSA_1x02_P1.25mm_Vertical"
-			(at 110.49 217.17 0)
+			(at 110.49 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12362,7 +12383,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 217.17 0)
+			(at 110.49 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12373,7 +12394,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 110.49 217.17 0)
+			(at 110.49 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
