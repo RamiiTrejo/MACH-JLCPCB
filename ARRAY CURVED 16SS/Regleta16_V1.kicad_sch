@@ -2453,7 +2453,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 36.83) (xy 276.86 36.83)
+			(xy 273.05 39.37) (xy 276.86 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2843,7 +2843,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 39.37) (xy 273.05 39.37)
+			(xy 276.86 36.83) (xy 273.05 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3811,7 +3811,7 @@
 		(uuid "d0b680e3-5ab1-4603-abad-50212f9149ba")
 	)
 	(label "CHC"
-		(at 276.86 36.83 180)
+		(at 276.86 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3861,7 +3861,7 @@
 		(uuid "f14b057c-738a-4617-bae7-0f3395f43644")
 	)
 	(label "CHD"
-		(at 276.86 39.37 180)
+		(at 276.86 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5344,7 +5344,7 @@
 	)
 	(symbol
 		(lib_id "EEESTN5:Mounting_Hole")
-		(at 40.64 191.77 0)
+		(at 26.67 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5355,7 +5355,7 @@
 		(fields_autoplaced yes)
 		(uuid "11b3b193-6794-46b5-b28d-58fba448d725")
 		(property "Reference" "H2"
-			(at 43.18 191.7699 0)
+			(at 29.21 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5366,7 +5366,7 @@
 			)
 		)
 		(property "Value" "Mounting_Hole"
-			(at 40.64 188.595 0)
+			(at 26.67 180.975 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5377,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 40.64 191.77 0)
+			(at 26.67 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5388,7 +5388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 191.77 0)
+			(at 26.67 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5399,7 +5399,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 40.64 191.77 0)
+			(at 26.67 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9277,7 +9277,7 @@
 	)
 	(symbol
 		(lib_id "EEESTN5:Mounting_Hole")
-		(at 31.75 191.77 0)
+		(at 17.78 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9288,7 +9288,7 @@
 		(fields_autoplaced yes)
 		(uuid "60d9ac1c-be9c-478b-9198-f0953af56463")
 		(property "Reference" "H1"
-			(at 34.29 191.7699 0)
+			(at 20.32 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9299,7 +9299,7 @@
 			)
 		)
 		(property "Value" "Mounting_Hole"
-			(at 31.75 188.595 0)
+			(at 17.78 180.975 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9310,7 +9310,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 31.75 191.77 0)
+			(at 17.78 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9321,7 +9321,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 191.77 0)
+			(at 17.78 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9332,7 +9332,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 31.75 191.77 0)
+			(at 17.78 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11000,6 +11000,82 @@
 			(project "Regleta16_V1"
 				(path "/821e687b-a83e-4f08-80e9-263ff503b95b"
 					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EEESTN5:Mounting_Hole")
+		(at 26.67 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92ce4c6d-0731-47da-a231-91fb902189d8")
+		(property "Reference" "H4"
+			(at 29.21 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Mounting_Hole"
+			(at 26.67 186.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 26.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 26.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Regleta16_V1"
+				(path "/821e687b-a83e-4f08-80e9-263ff503b95b"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -13647,6 +13723,82 @@
 			(project "Regleta16_V1"
 				(path "/821e687b-a83e-4f08-80e9-263ff503b95b"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EEESTN5:Mounting_Hole")
+		(at 17.78 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0bb54ac-4f13-4977-a1b3-156839c4ff33")
+		(property "Reference" "H3"
+			(at 20.32 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Mounting_Hole"
+			(at 17.78 186.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 17.78 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 17.78 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Regleta16_V1"
+				(path "/821e687b-a83e-4f08-80e9-263ff503b95b"
+					(reference "H3")
 					(unit 1)
 				)
 			)
